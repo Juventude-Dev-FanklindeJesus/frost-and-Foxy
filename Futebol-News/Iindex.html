@@ -1,46 +1,212 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> Futebol News </title>
-      <link rel="stylesheet" href="style.css">
 
+    <title>Futebol News | Notícias do Futebol</title>
+
+    <link rel="stylesheet" href="./style.css">
 </head>
+
 <body>
-    <header>
-    <h1>FUTEBOL <span>NEWS</span></h1>
 
-    <var>
+<header class="cabecalho">
+    <div class="logo">FUTEBOL <span>NEWS</span></div>
 
+    <nav>
         <a href="#inicio">Início</a>
         <a href="#noticias">Notícias</a>
+        <a href="#brasileirao">Brasileirão</a>
         <a href="#jogos">Jogos</a>
         <a href="#mercado">Mercado da Bola</a>
-
-    </var>
-    </header>
-
-<section class="banner" id="inicio">
-
-    <h2>O MUNDO DO FUTEBOL</h2>
-    <p>As principais notícias do futebol brasileiro e mundial.</p>
-    </section>
+    </nav>
+</header>
 
 <main>
-    <section id="noticias">
+
+    <section class="destaque" id="inicio">
+        <div class="destaque-conteudo">
+            <span class="etiqueta">PORTAL DE FUTEBOL</span>
+
+            <h1>O futebol acontece aqui!</h1>
+
+            <p>
+                Notícias, resultados, transferências e tudo
+                que movimenta o futebol brasileiro e mundial.
+            </p>
+
+            <a href="#noticias" class="botao">
+                Ver notícias
+            </a>
+        </div>
+    </section>
+
+    <section class="secao" id="noticias">
         <h2 class="titulo">Últimas notícias</h2>
-        <div class="noticias">
-            <article class="card">
-                <img src=
-                <div class="conteudo">
-                    <span>FUTEBOL EUROPEU</span>
-                    <h3>As novidades do futebol europeu</h3>
-                    <p>Acompanhe os principais acontecimentos dos grandes clubes.</p>
+
+        <input
+            type="text"
+            id="pesquisa"
+            placeholder="Pesquisar notícias, clubes ou jogadores..."
+        >
+
+        <div class="grade-noticias" id="grade-noticias">
+
+            <article class="noticia">
+                <div class="imagem flamengo">
+                    <span>🏆</span>
+                    <strong>CAMPEÃO 2026</strong>
+                </div>
+
+                <div class="noticia-conteudo">
+                    <span class="categoria">BRASILEIRÃO</span>
+
+                    <h3>Flamengo conquista o Brasileirão 2026!</h3>
+
+                    <p>
+                        O Flamengo empatou com o Palmeiras por 1 a 1
+                        e garantiu o título brasileiro com duas
+                        rodadas de antecedência.
+                    </p>
+
+                    <a href="#brasileirao">Leia mais</a>
                 </div>
             </article>
 
-        
+            <article class="noticia">
+                <div class="imagem europa">
+                    <span>⚽</span>
+                    <strong>FUTEBOL EUROPEU</strong>
+                </div>
+
+                <div class="noticia-conteudo">
+                    <span class="categoria">EUROPA</span>
+
+                    <h3>Grandes clubes disputam competições europeias</h3>
+
+                    <p>
+                        Os principais clubes do continente seguem
+                        na disputa por títulos e vagas nas decisões.
+                    </p>
+
+                    <a href="#jogos">Ver jogos</a>
+                </div>
+            </article>
+
+            <article class="noticia">
+                <div class="imagem mercado">
+                    <span>💰</span>
+                    <strong>MERCADO DA BOLA</strong>
+                </div>
+
+                <div class="noticia-conteudo">
+                    <span class="categoria">TRANSFERÊNCIAS</span>
+
+                    <h3>Clubes começam planejamento para 2027</h3>
+
+                    <p>
+                        As equipes já avaliam reforços e possíveis
+                        mudanças nos elencos para a próxima temporada.
+                    </p>
+
+                    <a href="#mercado">Saiba mais</a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="secao noticia-principal" id="brasileirao">
+
+        <span class="categoria">EDIÇÃO ESPECIAL • 2026</span>
+
+        <h2>FLAMENGO É CAMPEÃO BRASILEIRO DE 2026!</h2>
+
+        <div class="faixa-campeao">
+            <div class="trofeu">🏆</div>
+
+            <div>
+                <h3>FLAMENGO</h3>
+                <p>CAMPEÃO BRASILEIRO 2026</p>
+            </div>
+        </div>
+
+        <h3>O título foi confirmado diante do Palmeiras</h3>
+
+        <p>
+            O Flamengo conquistou o Campeonato Brasileiro de 2026
+            no dia 21 de novembro. Em uma partida disputada no
+            estádio do Palmeiras, as equipes empataram por 1 a 1.
+        </p>
+
+        <p>
+            Jhon Arias abriu o placar para o Palmeiras, enquanto
+            Samuel Lino marcou o gol de empate do Flamengo.
+            O resultado garantiu o título rubro-negro na
+            36ª rodada, com duas rodadas de antecedência.
+        </p>
+
+        <p>
+            Com a conquista de 2026, o Flamengo também garantiu
+            o bicampeonato brasileiro consecutivo, após vencer
+            a edição de 2025.
+        </p>
+
+        <p class="fonte">
+            Fonte: Confederação Brasileira de Futebol (CBF)
+        </p>
+
+        <a
+            href="https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/a/flamengo-conquista-brasileirao-2026"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="botao"
+        >
+            Conferir notícia na CBF
+        </a>
+    </section>
+
+    <section class="secao" id="jogos">
+        <h2 class="titulo">Jogos e resultados</h2>
+
+        <div class="jogo">
+            <span>🔴 Flamengo</span>
+            <strong>1 x 1</strong>
+            <span>Palmeiras 🟢</span>
+        </div>
+
+        <p class="observacao">
+            Resultado histórico da partida que confirmou o título
+            brasileiro de 2026.
+        </p>
+    </section>
+
+    <section class="secao" id="mercado">
+        <h2 class="titulo">Mercado da bola</h2>
+
+        <div class="mercado-card">
+            <span>💰</span>
+            <div>
+                <h3>Temporada 2027</h3>
+                <p>
+                    Acompanhe rumores, negociações e contratações
+                    dos principais clubes do futebol.
+                </p>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <h2>FUTEBOL <span>NEWS</span></h2>
+    <p>Seu portal de notícias sobre o mundo do futebol.</p>
+    <p>© 2026 - Futebol News</p>
+</footer>
+
+<script src="./script.js"></script>
 
 </body>
 </html>
